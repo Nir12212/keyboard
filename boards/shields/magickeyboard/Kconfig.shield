@@ -1,0 +1,5 @@
+config SHIELD_MAGICKEYBOARD
+    def_bool $(shields_list_contains,magickeyboard)
+
+config SHIELD_MAGICKEYBOARD_DONGLE
+    def_bool $(shields_list_contains,magickeyboard_dongle)
